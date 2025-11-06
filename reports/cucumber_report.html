@@ -1,0 +1,156 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;successful-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 178817500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on the login page",
+            "match": {
+              "location": "step-definitions\\loginsptep.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3794521399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters valid credentials",
+            "match": {
+              "location": "step-definitions\\loginsptep.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 296447899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "user should be redirected to home page",
+            "match": {
+              "location": "step-definitions\\loginsptep.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9062200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 33443199
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "features\\login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "search;search-valid-item",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Search valid item",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 135645000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on search page",
+            "match": {
+              "location": "step-definitions\\searchsteps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 20492862900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user searches for a valid item",
+            "match": {
+              "location": "step-definitions\\searchsteps.ts:13"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 115509000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "results should be displayed",
+            "match": {
+              "location": "step-definitions\\searchsteps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 17107399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 62529800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "search",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Search",
+    "tags": [],
+    "uri": "features\\search.feature"
+  }
+]
